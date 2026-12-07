@@ -1982,6 +1982,14 @@ section {
 /*--------------------------------------------------------------
 # Footer
 --------------------------------------------------------------*/
+/* 只修改 about.html 的 Footer */
+.about-page #footer {
+  background-color: #3C3C3C;
+}
+
+.about-page #footer .footer-top {
+  background-color: #5B5B5B;
+}
 #footer {
   background: #616130;
   padding: 0 0 30px 0;
