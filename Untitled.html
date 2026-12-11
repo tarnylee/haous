@@ -1,0 +1,908 @@
+<!DOCTYPE html><html lang="zh-Hant" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAOUS. — Independent Design Studio｜極簡編輯式設計工作室</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fd40b1f539f36170===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#171717',
+        'on-primary': '#F4F1EB',
+        'secondary': '#D9D5CE',
+        'on-secondary': '#171717',
+        'accent': '#A68B70',
+        'on-accent': '#171717',
+        'accent-text': '#715A42',
+        'surface': '#F4F1EB',
+        'surface-elevated': '#FEFCF8',
+        'surface-container': '#E6E2DB',
+        'on-surface': '#171717',
+        'on-surface-variant': '#5F5E5E',
+        'outline': '#D9D5CE',
+        'outline-strong': '#171717',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '58px', letterSpacing: '-0.8px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="font-display text-headline-md tracking-tight text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
+          <span data-design-text-token="headline-md">HAOUS.</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#about" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">ABOUT</a>
+          <a href="#services" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">SERVICES</a>
+          <a href="#works" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">WORKS</a>
+          <a href="#pricing" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">PRICING</a>
+          <a href="#contact" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">CONTACT</a>
+        </nav>
+
+        <button id="mobile-menu-toggle" type="button" aria-label="開啟選單" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-outline text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden border-t border-outline bg-surface px-gutter-lg py-gutter-lg">
+        <nav class="flex flex-col gap-gutter-md">
+          <a href="#about" class="font-label text-label-lg text-on-surface py-gutter-xs uppercase">ABOUT</a>
+          <a href="#services" class="font-label text-label-lg text-on-surface py-gutter-xs uppercase">SERVICES</a>
+          <a href="#works" class="font-label text-label-lg text-on-surface py-gutter-xs uppercase">WORKS</a>
+          <a href="#pricing" class="font-label text-label-lg text-on-surface py-gutter-xs uppercase">PRICING</a>
+          <a href="#contact" class="font-label text-label-lg text-on-surface py-gutter-xs uppercase">CONTACT</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl md:pt-section-sm pb-section-sm">
+        <div class="grid grid-cols-12 gap-gutter-lg">
+          <div class="col-span-12 lg:col-span-10 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase tracking-widest">
+              INDEPENDENT DESIGN STUDIO
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Design Beyond The Ordinary.
+            </h1>
+
+            <p data-design-text-token="headline-md" class="font-body text-headline-md text-on-surface text-pretty">
+              讓設計不只是好看，更能解決需求。
+            </p>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              平面設計・商業空間・網站設計・視覺整合
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="#works" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-gutter-md rounded border border-outline-strong transition-colors duration-state-change ease-state-change hover:bg-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent uppercase tracking-wider">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">EXPLORE WORKS ↗</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-surface-elevated text-on-surface px-gutter-lg py-gutter-md rounded border border-outline-strong transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent uppercase tracking-wider">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">CONTACT US ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase Collage -->
+        <div class="relative mt-gutter-xl md:mt-12 bg-surface-container border border-outline rounded-lg p-gutter-md md:p-gutter-lg">
+          <div class="grid grid-cols-12 gap-gutter-md">
+            <div class="col-span-12 md:col-span-4 flex flex-col gap-gutter-md">
+              <div class="overflow-hidden rounded-md bg-surface-elevated aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBT70XU96Kw-CXBxeEbZxxRs1JX93sCnAJ0qd9iDRcboyEWgczJtr_0y21EkH7A4QetHqPEdznTHb_7bR1WNsqKE8BVtcYuqi12k3FCcI1g7uXcf_dtDJaXNxNT5A2z2jMzZ5_JHjuagmUpXZ13Ed9FhQ3nP9WwJYVlut8cGhTl8AqynZYpNYS5pJRGA38d1Y8kMALsjSWSRUSOdiCWZkFsyI-xJduuzsXjeLrr_OyGItD4clHlWHkDF-CWdF1ZnLsLS0" alt="HAOUS 書籍裝幀與品牌識別主視覺" class="w-full h-full object-cover" data-stitch-original-src="339e4e52f853594d===../../images/work_02_graphic_monograph.jpg">
+              </div>
+              <div class="overflow-hidden rounded-md bg-surface-elevated aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvnhWodFAfzT5LyvMPUlbttTehxi_UP9n0H3s230XNPusj367SEE68ckGC2rSuqwr9JV5RyBs-m_ML5aPx17Uio3zOwx7ZldPYrgX5e-LnzAklmdIxAiUwWOrBbG5Udlw3aBjNqSnCxHX84_eqaDFqElB07f9LJjMfN3r-1tC2udc4nfcAENcfElwTVNvMg3JBlrDsTCj4oGw0q3e7oTJVBMcmKi4POxFMEuB41C5Rp5iyp8K8eUdSxhdrNQ5bRjkEAQpmZg" alt="HAOUS 品牌包裝設計主視覺" class="w-full h-full object-cover" data-stitch-original-src="63f6de5aaf10aba9===../../images/work_05_packaging_botanical.jpg">
+              </div>
+            </div>
+
+            <div class="col-span-12 md:col-span-4 flex flex-col gap-gutter-md">
+              <div class="overflow-hidden rounded-md bg-surface-elevated aspect-[3/2]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3T299FBvVTqZL6c9iC0wtR4b8rkcvYkcw98-0aJcYgo-0TsNEp7abSn2I4UTVXd28JJ1niPjvezofEkMi20skF5jgXlAd5XhtAkhfwmo3bDqh19M8mTrq9DsK1rslQRCTfZFP06rS0aRIbCRkgnPqjAQJbJY1TooVvlfb5YpbVGzbaG6vjr7UcHmGWXtmFC8A3b8UfCl9HPMcQUJbTs3Npb8axZOTK3LJ9il-7xFvgqxruVE1LbxPdCXnGq88" alt="HAOUS 商業空間設計主視覺" class="w-full h-full object-cover" data-stitch-original-src="8efa53ae61bf88e8===../../images/work_01_spatial_kanso.jpg">
+              </div>
+              <div class="overflow-hidden rounded-md bg-surface-elevated aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3dodvjQbMFQhX3X_SwqKzVIXpsCYLR33Je9Nbl5u8YHfU_P1rXKO2k8vFffYD_TsdR4YE-owrodu1t8cJp8ybPN097XhW7xjLvKX300dng0BDwqC8Nyj2d6mW0ws7AIkTCCfnuE0j8TB5NXh_Tel7qKpx_ZrW0qBHvpaMrmRxkrMxNMyNdvJghithjmNLZ8oI0LjOwlZrDoIsp1fXfcQVkH0f8POj8dBraiAIlF5jYgxIQXfSjpU6NKR9X1g" alt="HAOUS 網站數位設計主視覺" class="w-full h-full object-cover" data-stitch-original-src="555077cecb9d694e===../../images/work_03_web_atelier.jpg">
+              </div>
+            </div>
+
+            <div class="col-span-12 md:col-span-4 flex flex-col gap-gutter-md">
+              <div class="overflow-hidden rounded-md bg-surface-elevated aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2YpA-FtH7x5ACKwGsh3E3mTL25irDKGvOTh2FC-15OjEKJO5clORhuncKlqpE6oAKrX5s7ul7oao6s4GPZgRmH2UQqvYAkkhKVvsrh-P3bqcoDXNMVcGpbvpTr0Ilx1tpiYmB-RORrEC93HNq4rxi3nsCvKPT8ufrNpshJSs364UUxMUPSAAFTtVtbv9YaYpsDbNv6ELXnmVuS1Os4dvW-iacReQGAvMR2Pb98cxkcYcWrkdkLI0cBj9U-BhyGQ" alt="HAOUS 展售空間與陳列設計" class="w-full h-full object-cover" data-stitch-original-src="6ded4cfa38533aaf===../../images/work_04_spatial_aesop.jpg">
+              </div>
+              <div class="overflow-hidden rounded-md bg-surface-elevated aspect-[3/2]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHv-c7piYFTmebiMo1g7cHSQ-x4NLwaCrg_yOhX1f97U0sK4Bsy8FJBu1VK__R5q_YDROJbJRcDnCQrEY46u3lGAhnE8Grru4QdaVQZVypikW4bL1BEchVtCXX26Z-BF7YXLzPNwnyFyiUwDg2wiJUR_ewPYpcPOtPUqZFx9C2M8XPDCzfKuEI9Q4rleVpMWsJ1QeQ_MljfU-u7XwcOI9Pipk0ClVDKSWTzQ3MHOUgsYUrdhruT6m96c2r-utI0u__piOKQg" alt="HAOUS 插畫與展覽視覺" class="w-full h-full object-cover" data-stitch-original-src="e7dedfe49fa0afd6===../../images/work_06_creative_exhibition.jpg">
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center -mb-10 mt-gutter-md">
+            <!-- COMPONENT: button-icon -->
+            <a href="#works" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="向下瀏覽精選作品" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-elevated text-on-surface border border-outline transition-colors duration-state-change ease-state-change hover:border-outline-strong hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_downward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Works (6 Works, Irregular Editorial Grid) -->
+      <section id="works" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
+              01 / SELECTED WORKS — 2026
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Selected Works.
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-md">
+            精選近期跨領域代表作品，涵蓋品牌視覺、商業空間與數位體驗，以精準比例呈現設計與場域的對話。
+          </p>
+        </div>
+
+        <div class="grid grid-cols-12 gap-x-gutter-lg gap-y-gutter-xl">
+          <!-- Work 1: 7 cols (3:2) -->
+          <div class="col-span-12 md:col-span-7">
+            <a href="#contact" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md">
+              <div class="overflow-hidden rounded-md bg-surface-container aspect-[3/2]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3T299FBvVTqZL6c9iC0wtR4b8rkcvYkcw98-0aJcYgo-0TsNEp7abSn2I4UTVXd28JJ1niPjvezofEkMi20skF5jgXlAd5XhtAkhfwmo3bDqh19M8mTrq9DsK1rslQRCTfZFP06rS0aRIbCRkgnPqjAQJbJY1TooVvlfb5YpbVGzbaG6vjr7UcHmGWXtmFC8A3b8UfCl9HPMcQUJbTs3Npb8axZOTK3LJ9il-7xFvgqxruVE1LbxPdCXnGq88" alt="Kanso Roastery Flagship 商業空間設計" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="8efa53ae61bf88e8===../../images/work_01_spatial_kanso.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-md border-b border-outline pb-gutter-md">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-accent-text transition-colors duration-state-change">
+                    Kanso Roastery Flagship
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    商業空間設計・品牌識別系統
+                  </p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">2026</span>
+              </header>
+            </a>
+          </div>
+
+          <!-- Work 2: 5 cols (4:3) -->
+          <div class="col-span-12 md:col-span-5 md:pt-gutter-xl">
+            <a href="#contact" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md">
+              <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBT70XU96Kw-CXBxeEbZxxRs1JX93sCnAJ0qd9iDRcboyEWgczJtr_0y21EkH7A4QetHqPEdznTHb_7bR1WNsqKE8BVtcYuqi12k3FCcI1g7uXcf_dtDJaXNxNT5A2z2jMzZ5_JHjuagmUpXZ13Ed9FhQ3nP9WwJYVlut8cGhTl8AqynZYpNYS5pJRGA38d1Y8kMALsjSWSRUSOdiCWZkFsyI-xJduuzsXjeLrr_OyGItD4clHlWHkDF-CWdF1ZnLsLS0" alt="Monograph Vol. IV 書籍裝幀設計" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="339e4e52f853594d===../../images/work_02_graphic_monograph.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-md border-b border-outline pb-gutter-md">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-accent-text transition-colors duration-state-change">
+                    Monograph Vol. IV
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    平面設計・書籍編輯與裝幀
+                  </p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">2026</span>
+              </header>
+            </a>
+          </div>
+
+          <!-- Work 3: 5 cols (4:3) -->
+          <div class="col-span-12 md:col-span-5">
+            <a href="#contact" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md">
+              <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3dodvjQbMFQhX3X_SwqKzVIXpsCYLR33Je9Nbl5u8YHfU_P1rXKO2k8vFffYD_TsdR4YE-owrodu1t8cJp8ybPN097XhW7xjLvKX300dng0BDwqC8Nyj2d6mW0ws7AIkTCCfnuE0j8TB5NXh_Tel7qKpx_ZrW0qBHvpaMrmRxkrMxNMyNdvJghithjmNLZ8oI0LjOwlZrDoIsp1fXfcQVkH0f8POj8dBraiAIlF5jYgxIQXfSjpU6NKR9X1g" alt="Atelier Lin Architecture 品牌官網設計" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="555077cecb9d694e===../../images/work_03_web_atelier.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-md border-b border-outline pb-gutter-md">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-accent-text transition-colors duration-state-change">
+                    Atelier Lin Architecture
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    網站設計・數位體驗整合
+                  </p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">2025</span>
+              </header>
+            </a>
+          </div>
+
+          <!-- Work 4: 7 cols (3:2) -->
+          <div class="col-span-12 md:col-span-7">
+            <a href="#contact" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md">
+              <div class="overflow-hidden rounded-md bg-surface-container aspect-[3/2]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2YpA-FtH7x5ACKwGsh3E3mTL25irDKGvOTh2FC-15OjEKJO5clORhuncKlqpE6oAKrX5s7ul7oao6s4GPZgRmH2UQqvYAkkhKVvsrh-P3bqcoDXNMVcGpbvpTr0Ilx1tpiYmB-RORrEC93HNq4rxi3nsCvKPT8ufrNpshJSs364UUxMUPSAAFTtVtbv9YaYpsDbNv6ELXnmVuS1Os4dvW-iacReQGAvMR2Pb98cxkcYcWrkdkLI0cBj9U-BhyGQ" alt="Sōl Concept Store 零售空間設計" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="6ded4cfa38533aaf===../../images/work_04_spatial_aesop.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-md border-b border-outline pb-gutter-md">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-accent-text transition-colors duration-state-change">
+                    Sōl Concept Store
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    室內空間規劃・陳列視覺設計
+                  </p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">2025</span>
+              </header>
+            </a>
+          </div>
+
+          <!-- Work 5: 6 cols (4:3) -->
+          <div class="col-span-12 md:col-span-6">
+            <a href="#contact" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md">
+              <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvnhWodFAfzT5LyvMPUlbttTehxi_UP9n0H3s230XNPusj367SEE68ckGC2rSuqwr9JV5RyBs-m_ML5aPx17Uio3zOwx7ZldPYrgX5e-LnzAklmdIxAiUwWOrBbG5Udlw3aBjNqSnCxHX84_eqaDFqElB07f9LJjMfN3r-1tC2udc4nfcAENcfElwTVNvMg3JBlrDsTCj4oGw0q3e7oTJVBMcmKi4POxFMEuB41C5Rp5iyp8K8eUdSxhdrNQ5bRjkEAQpmZg" alt="Verdant Apothecary 包裝設計" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="63f6de5aaf10aba9===../../images/work_05_packaging_botanical.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-md border-b border-outline pb-gutter-md">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-accent-text transition-colors duration-state-change">
+                    Verdant Apothecary
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    包裝結構設計・印刷材質工藝
+                  </p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">2025</span>
+              </header>
+            </a>
+          </div>
+
+          <!-- Work 6: 6 cols (4:3) -->
+          <div class="col-span-12 md:col-span-6 md:pt-gutter-xl">
+            <a href="#contact" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md">
+              <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHv-c7piYFTmebiMo1g7cHSQ-x4NLwaCrg_yOhX1f97U0sK4Bsy8FJBu1VK__R5q_YDROJbJRcDnCQrEY46u3lGAhnE8Grru4QdaVQZVypikW4bL1BEchVtCXX26Z-BF7YXLzPNwnyFyiUwDg2wiJUR_ewPYpcPOtPUqZFx9C2M8XPDCzfKuEI9Q4rleVpMWsJ1QeQ_MljfU-u7XwcOI9Pipk0ClVDKSWTzQ3MHOUgsYUrdhruT6m96c2r-utI0u__piOKQg" alt="Botanical Geometry 插畫與展覽海報" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="e7dedfe49fa0afd6===../../images/work_06_creative_exhibition.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-md border-b border-outline pb-gutter-md">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-accent-text transition-colors duration-state-change">
+                    Botanical Geometry
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    插畫創作・文創展覽視覺
+                  </p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">2025</span>
+              </header>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section (WHAT WE DO / Our Services.) -->
+      <section id="services" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+        <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
+            WHAT WE DO
+          </span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Our Services.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+          <!-- Service 1: Graphic Design -->
+          <article class="flex flex-col gap-gutter-md">
+            <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEx22mcZQrIlde27KebUWdxLLOJ34hCWmn2qy5CKsAe_4Wa7uCV_PjDyB4FruUkSjNYoHtvQm3gvE_NMffzSl0qPuoh5o1uzJq_Kqp7Nuw9pZ38pkqcIw6GAeVvD-N6RZKAfMSxQWsqLwO7zqIExh19yhfekAb1ufQyHP8RNe-PCnkMoEdDDYgDmjSb0sgUGm5m6nY2JeXleYwVO7W1CGZtws46nXtlTvE7ShOZtAJR6Br46p3E1IbGQ" alt="Graphic Design 平面與印刷設計" class="w-full h-full object-cover" data-stitch-original-src="3afd9975709331a8===../../images/service_graphic.jpg">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Graphic Design</h3>
+              <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">平面與印刷設計</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                從品牌識別系統（CIS）、名片與印刷品、書籍裝幀到商品包裝結構，建立清晰且具記憶點的視覺語言。
+              </p>
+            </div>
+          </article>
+
+          <!-- Service 2: Interior Design -->
+          <article class="flex flex-col gap-gutter-md">
+            <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrButRVw7m_F7IkxyfKMRtyhVKcrZp-_XETv3bLgykUFtcV-kMd9omHGGVIaXKe3R6y_REoBdwkmOZiDg3yGAFUl3JD-1zdcX9A8IRZ9ix9OXbIC_cpKGKnctmwvUZiQCNHR2K6who3_0xlDKTHllV_oLL6qCnkDPu9AGxeoZFRuXIO6Uz0AoTMm32XU28eeAX8wVvIYIneWLopWqyCIbgi6Ra50dpwVhQsnXsMDF8j73Ef0-kc4Lz3paqI" alt="Interior Design 室內與空間設計" class="w-full h-full object-cover" data-stitch-original-src="2ad33df56abe33f3===../../images/service_interior.jpg">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Interior Design</h3>
+              <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">室內與空間設計</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                商業空間、餐飲咖啡廳、選物零售店與展場空間規劃，整合動線機能、材質肌理與自然光影體驗。
+              </p>
+            </div>
+          </article>
+
+          <!-- Service 3: Web Design -->
+          <article class="flex flex-col gap-gutter-md">
+            <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDAHkimQk6L38S57gV6QQPMWpnIhQdqkYgwekEmxhY00NVo7gHRsAZfHfI4lo6JG2KcpbfJJe1GWf_J6JgkLHaQNWYIhONrxf6wkCt5SSHtr1qBN59eOYuh-FKPJ6HHZM_hoLZdblTJLAtgJlbPxlgVPfwNrugOBNGIeDPvUh6taVQPoqC4Di6S3Zr8UPRxczBUsK97R8Hm0qCC21CkZXo2csLDNw5T78e_fbVESBC4uDG6nDw" alt="Web Design 網站與數位設計" class="w-full h-full object-cover" data-stitch-original-src="8db6c9dd73fd122e===../../images/service_web.jpg">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Web Design</h3>
+              <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">網站與數位設計</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                品牌形象官網、RWD 響應式介面設計與前端互動建置，讓線上體驗與實體品牌調性維持高度一致。
+              </p>
+            </div>
+          </article>
+
+          <!-- Service 4: Creative Design -->
+          <article class="flex flex-col gap-gutter-md">
+            <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrApLsn_9gLZbqtgmWJhLmnJmDqr_wnZjceuXiw8TBp7mEfGZCHeku2zWgz-MbuO34Gt-TaCgpsW-ncEfOvdQTKlJO2FNMBLsFON_DI1pEGUDIoH4AuJFP9XfHxbqXjmqOw2MrhNugtz0xQtNFMB9YqwnwL5PvSP28vl8OJd5xgAMKfP6YX68q6DI0mt2aB3YkmezkGZS5rQEQfWEE1zibnRPuxTWjk7KrO0dwFRlusOvHYULB1X5cTerg" alt="Creative Design 插畫與文創設計" class="w-full h-full object-cover" data-stitch-original-src="1544a418636d00cc===../../images/service_creative.jpg">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Creative Design</h3>
+              <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">插畫與文創設計</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                客製商業插畫、品牌視覺延伸周邊、文創禮品企劃與策展視覺，為品牌注入溫度與文化敘事。
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+        <div class="grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-12 lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
+                02 / ABOUT HAOUS
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+                設計是理性架構與感性體驗的總和。
+              </h2>
+            </div>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+              HAOUS. 成立於台北，是一間專注於品牌視覺、商業空間與數位網站的獨立設計工作室。我們相信好的設計不該只停留在視覺表層，而是從商業問題與使用情境出發，找出最精準且長久的解決方案。
+            </p>
+
+            <div class="grid grid-cols-3 gap-gutter-lg border-t border-b border-outline py-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface tabular-nums">8+</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">年跨領域設計經驗</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface tabular-nums">60+</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">品牌與空間落地案</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface tabular-nums">4</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">大設計專業整合</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span class="font-body text-body-md bg-surface-elevated border border-outline px-gutter-md py-gutter-xs rounded-sm text-on-surface">品牌識別 CIS</span>
+              <span class="font-body text-body-md bg-surface-elevated border border-outline px-gutter-md py-gutter-xs rounded-sm text-on-surface">商業空間規劃</span>
+              <span class="font-body text-body-md bg-surface-elevated border border-outline px-gutter-md py-gutter-xs rounded-sm text-on-surface">網站前端建置</span>
+              <span class="font-body text-body-md bg-surface-elevated border border-outline px-gutter-md py-gutter-xs rounded-sm text-on-surface">印刷與材質監製</span>
+            </div>
+          </div>
+
+          <div class="col-span-12 lg:col-span-6">
+            <div class="overflow-hidden rounded-md bg-surface-container aspect-[3/2]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDiKyOaivi498Dq_Yq5kwH0kuAzQSuTEsQ7fIUIJseHnaZc8tV1-QV-Casd4MKxg24WUBpSxxzozRqQwFUvI-ApvbtWSsAidS5VWrM_qv7sQzPu4UhK9aD7Ntz63OLDICPUg8FwtHQB0fwTef-hne9hBKH4hZJPMZGECE9qCG1WC1IgBH7vkJ8_MbHrbYUsAXEtE6sZOrJdARSp7zjFEZD-SHfQxuaUq314BdVWQQKaTD3OWG9" alt="HAOUS 設計工作室日常與材質樣本" class="w-full h-full object-cover" data-stitch-original-src="02bd06f03e6206cb===../../images/about_studio.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process Section (5 Stages) -->
+      <section id="process" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
+              03 / WORKFLOW
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              五階段接案流程
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-md">
+            透明且有節奏的合作流程，讓每個決策階段都有清楚的產出與溝通依據。
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-gutter-lg border-t border-outline pt-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-accent-text tabular-nums">01</span>
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">需求訪談與定位</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              釐清品牌核心、商業目標、受眾輪廓與預算時程，確認合作範疇。
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-accent-text tabular-nums">02</span>
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">策略企劃與提案</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              建立情緒版、材質方向、平面動線或網站架構草圖，定調設計方向。
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-accent-text tabular-nums">03</span>
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">視覺與空間設計</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              展開主視覺、3D 空間模擬或介面高擬真設計，進行階段性檢視。
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-accent-text tabular-nums">04</span>
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">細節深化與執行</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              完備印前完稿、施工圖面放樣或前端響應式開發與測試微調。
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-accent-text tabular-nums">05</span>
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">交付驗收與支援</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              完整原始檔、規範手冊與網站上線交付，提供後續延伸諮詢。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why HAOUS Section -->
+      <section id="why-haous" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+        <div class="grid grid-cols-12 gap-gutter-xl">
+          <div class="col-span-12 lg:col-span-4 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
+              04 / WHY HAOUS
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              跨領域設計整合的真正價值
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              不必分別對接平面、室內與網頁團隊，由同一組設計總監統籌品牌的每一次接觸點。
+            </p>
+          </div>
+
+          <div class="col-span-12 lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-elevated border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">01 / CONSISTENCY</span>
+                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">品牌調性零落差</h3>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  從 Logo 印刷、店面材質到網站字體排版，維持統一的美學語言與空間氛圍。
+                </p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-elevated border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">02 / EFFICIENCY</span>
+                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">單一窗口高效率</h3>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  減少跨團隊反覆溝通與轉譯成本，同步推進品牌視覺、空間設計與數位上線。
+                </p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-elevated border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">03 / EXECUTION</span>
+                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">務實落地能力</h3>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  熟悉印刷打樣、裝修工法與前端技術規格，確保設計稿在預算內完整實現。
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
+              05 / PRICING
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              收費方式與參考價格
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-md">
+            付款採階段制：簽約 40%、提案定案 30%、完稿交付 30%。實際報價依專案規模調整。
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Tier 1: Brand & Graphic -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-elevated border border-outline rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs border-b border-outline pb-gutter-md">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">GRAPHIC &amp; BRAND</span>
+                <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">品牌識別與平面設計</h3>
+                <p data-design-text-token="headline-md" class="font-body text-headline-md text-on-surface tabular-nums">NT$ 60,000 起</p>
+              </header>
+              <div class="flex flex-col gap-gutter-sm">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  適合新創品牌建立完整視覺系統，或既有品牌進行形象升級。
+                </p>
+                <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface pt-gutter-xs">
+                  <li>• 品牌標誌與標準字設計</li>
+                  <li>• 色彩與排版規範手冊</li>
+                  <li>• 名片、信封等基礎事務用品</li>
+                  <li>• 印刷材質建議與打樣確認</li>
+                </ul>
+              </div>
+            </div>
+            <footer>
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-surface-elevated text-on-surface px-gutter-lg py-gutter-md rounded border border-outline-strong transition-colors duration-state-change ease-state-change hover:bg-surface-container uppercase tracking-wider">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">諮詢品牌方案 ↗</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Tier 2: Web Design -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-elevated border border-outline-strong rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs border-b border-outline pb-gutter-md">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">WEB &amp; DIGITAL</span>
+                <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">形象網站設計與建置</h3>
+                <p data-design-text-token="headline-md" class="font-body text-headline-md text-on-surface tabular-nums">NT$ 90,000 起</p>
+              </header>
+              <div class="flex flex-col gap-gutter-sm">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  量身打造高質感品牌官網，兼顧桌面與行動裝置瀏覽體驗。
+                </p>
+                <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface pt-gutter-xs">
+                  <li>• 網站資訊架構與動線規劃</li>
+                  <li>• 客製 UI/UX 與 RWD 響應式設計</li>
+                  <li>• 乾淨靜態或 CMS 前端開發</li>
+                  <li>• 基礎 SEO 與上線部署協助</li>
+                </ul>
+              </div>
+            </div>
+            <footer>
+              <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-gutter-md rounded border border-outline-strong transition-colors duration-state-change ease-state-change hover:bg-on-surface-variant uppercase tracking-wider">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">諮詢網站方案 ↗</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Tier 3: Interior & Integrated -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-elevated border border-outline rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs border-b border-outline pb-gutter-md">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">INTERIOR &amp; INTEGRATED</span>
+                <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">商業空間與整合專案</h3>
+                <p data-design-text-token="headline-md" class="font-body text-headline-md text-on-surface tabular-nums">NT$ 5,500 / 坪起</p>
+              </header>
+              <div class="flex flex-col gap-gutter-sm">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  針對實體門市、工作室或品牌旗艦空間提供完整設計規劃。
+                </p>
+                <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface pt-gutter-xs">
+                  <li>• 現場丈量與平面配置規劃</li>
+                  <li>• 3D 空間視覺模擬與材質板</li>
+                  <li>• 施工圖說繪製與燈光配置</li>
+                  <li>• 可搭配品牌＋網站整合優惠</li>
+                </ul>
+              </div>
+            </div>
+            <footer>
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-surface-elevated text-on-surface px-gutter-lg py-gutter-md rounded border border-outline-strong transition-colors duration-state-change ease-state-change hover:bg-surface-container uppercase tracking-wider">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">預約空間評估 ↗</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+        <div class="grid grid-cols-12 gap-gutter-xl">
+          <div class="col-span-12 lg:col-span-4 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
+              06 / FAQ
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              常見問題
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              若您有其他專案細節想先確認，歡迎隨時透過 LINE 或 Email 與我們聯繫。
+            </p>
+          </div>
+
+          <div class="col-span-12 lg:col-span-8">
+            <!-- COMPONENT: accordion-group -->
+            <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="border-t border-outline">
+              <details class="group border-b border-outline py-gutter-lg" open>
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">專案製作週期大約需要多久？</span>
+                  <span class="material-symbols-outlined text-title-lg text-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                </summary>
+                <div class="pt-gutter-md pr-gutter-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    平面與品牌識別約 4–6 週，形象網站設計與開發約 6–10 週，商業空間設計依坪數與工程複雜度約 8–16 週不等。急件專案可於初談時評估排程。
+                  </p>
+                </div>
+              </details>
+
+              <details class="group border-b border-outline py-gutter-lg">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">是否可以跨領域整合委託（例如品牌＋空間＋網站）？</span>
+                  <span class="material-symbols-outlined text-title-lg text-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                </summary>
+                <div class="pt-gutter-md pr-gutter-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    可以。跨領域整合是 HAOUS. 的核心強項，由同一組設計團隊統籌品牌識別、空間氛圍與數位體驗，能大幅降低溝通誤差並提供整合方案報價。
+                  </p>
+                </div>
+              </details>
+
+              <details class="group border-b border-outline py-gutter-lg">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">設計提案包含幾次修改？</span>
+                  <span class="material-symbols-outlined text-title-lg text-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                </summary>
+                <div class="pt-gutter-md pr-gutter-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    每個階段皆包含 2–3 次細部微調，在進入正式設計前我們會透過策略訪談與情緒版對齊方向，確保每次提案都在軌道上。
+                  </p>
+                </div>
+              </details>
+
+              <details class="group border-b border-outline py-gutter-lg">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">委託設計前需要準備哪些資料？</span>
+                  <span class="material-symbols-outlined text-title-lg text-on-surface-variant transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+                </summary>
+                <div class="pt-gutter-md pr-gutter-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    建議先整理品牌簡介、預計上線或開幕日期、偏好的參考風格案例以及初步預算區間，若尚無完整方向也沒關係，我們會協助釐清。
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+        <div class="grid grid-cols-12 gap-gutter-xl">
+          <div class="col-span-12 lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
+                07 / CONTACT
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+                與我們聊聊您的下一個計畫。
+              </h2>
+            </div>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              歡迎透過 LINE 官方帳號、Email 或右側詢價表單聯繫，我們將於 1–2 個工作日內回覆並安排初步諮詢。
+            </p>
+
+            <div class="flex flex-col gap-gutter-md pt-gutter-sm border-t border-outline">
+              <div class="flex items-center justify-between py-gutter-xs border-b border-outline">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">LINE OFFICIAL</span>
+                <a href="#contact" class="font-title text-title-md text-on-surface hover:text-accent-text transition-colors duration-state-change">@haous.studio ↗</a>
+              </div>
+              <div class="flex items-center justify-between py-gutter-xs border-b border-outline">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">EMAIL</span>
+                <a href="mailto:hello@haous-studio.com" class="font-title text-title-md text-on-surface hover:text-accent-text transition-colors duration-state-change">hello@haous-studio.com ↗</a>
+              </div>
+              <div class="flex items-center justify-between py-gutter-xs border-b border-outline">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">STUDIO</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">台北市大安區仁愛路四段</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-12 lg:col-span-7">
+            <form id="inquiry-form" class="bg-surface-elevated border border-outline rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface uppercase">您的稱呼 / 品牌名稱</span>
+                  <input type="text" required placeholder="例如：林先生 / Kanso Roastery" class="w-full rounded bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-outline-strong focus:ring-1 focus:ring-accent">
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface uppercase">聯絡 Email</span>
+                  <input type="email" required placeholder="name@company.com" class="w-full rounded bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-outline-strong focus:ring-1 focus:ring-accent">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface uppercase">需求類別</span>
+                  <select class="w-full rounded bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-outline-strong focus:ring-1 focus:ring-accent">
+                    <option>平面與品牌設計（Graphic Design）</option>
+                    <option>商業空間設計（Interior Design）</option>
+                    <option>網站與數位設計（Web Design）</option>
+                    <option>插畫與文創設計（Creative Design）</option>
+                    <option>跨領域視覺整合專案</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface uppercase">預算區間</span>
+                  <select class="w-full rounded bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-outline-strong focus:ring-1 focus:ring-accent">
+                    <option>NT$ 60,000 – 100,000</option>
+                    <option>NT$ 100,000 – 250,000</option>
+                    <option>NT$ 250,000 – 500,000</option>
+                    <option>NT$ 500,000 以上</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface uppercase">專案簡介與預計時程</span>
+                <textarea rows="4" placeholder="請簡述您的品牌背景、設計需求或預期上線時間..." class="w-full rounded bg-surface border border-outline px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-outline-strong focus:ring-1 focus:ring-accent"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+                <!-- COMPONENT: button-with-icon -->
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-gutter-md rounded border border-outline-strong transition-colors duration-state-change ease-state-change hover:bg-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">送出專案詢價 ↗</span>
+                </button>
+                <span id="form-feedback" class="hidden font-body text-body-md text-accent-text">
+                  已收到您的詢價資訊，我們將盡快與您聯繫。
+                </span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-outline bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-on-surface">HAOUS.</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            © 2026 HAOUS. Independent Design Studio. All rights reserved.
+          </span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-xl">
+          <a href="#works" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">WORKS</a>
+          <a href="#services" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">SERVICES</a>
+          <a href="#pricing" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">PRICING</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">INSTAGRAM ↗</a>
+          <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">BEHANCE ↗</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+
+      var form = document.getElementById('inquiry-form');
+      var feedback = document.getElementById('form-feedback');
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          feedback.classList.remove('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
