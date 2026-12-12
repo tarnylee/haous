@@ -182,29 +182,29 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
 
       <!-- ABOUT Mobile Dropdown -->
-      
 <details class="group">
 
   <summary class="flex items-center justify-between cursor-pointer list-none py-gutter-xs">
 
-    <!-- ABOUT 文字：連結首頁 #about -->
     <a href="#about"
        class="font-label text-label-lg text-on-surface uppercase hover:text-accent-text transition-colors"
        onclick="event.stopPropagation();">
       ABOUT
     </a>
 
-    <!-- 箭頭：展開下拉選單 -->
     <span class="material-symbols-outlined text-base transition-transform duration-200 group-open:rotate-180">
       expand_more
     </span>
 
-  </summary><div class="pl-4 pb-2">
-  <a href="aboutus.html"
-     class="block py-3 font-label text-sm text-on-surface-variant hover:text-accent-text transition-colors">
-    About Us
-  </a>
-</div>
+  </summary>
+
+  <div class="pl-4 pb-2">
+    <a href="aboutus.html"
+       class="block py-3 font-label text-sm text-on-surface-variant hover:text-accent-text transition-colors">
+      About Us
+    </a>
+  </div>
+
 </details>
 
 
