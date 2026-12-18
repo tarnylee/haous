@@ -195,14 +195,32 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <!-- Secondary Gallery (4:3) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg py-gutter-xl">
-          <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
-            <img src="assets/img/portfolio/Threeview_4x3.png" alt="innodisk 宜鼎 三視圖" class="w-full h-full object-cover">
-          </div>
-          <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
-            <img src="assets/img/portfolio/proposal_4x3.png" alt="比稿透視圖" class="w-full h-full object-cover">
-          </div>
-        </div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg py-gutter-xl">
+
+  <!-- Image 1 -->
+  <div>
+    <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+      <img src="assets/img/portfolio/Threeview_4x3.png"
+           alt="innodisk 宜鼎 三視圖"
+           class="w-full h-full object-cover">
+    </div>
+    <p class="text-right text-sm text-gray-500 mt-2">
+      定稿三視圖
+    </p>
+  </div>
+
+  <!-- Image 2 -->
+  <div>
+    <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+      <img src="assets/img/portfolio/proposal_4x3.png"
+           alt="比稿透視圖"
+           class="w-full h-full object-cover">
+    </div>
+    <p class="text-right text-sm text-gray-500 mt-2">
+      第一版提案三視圖
+    </p>
+  </div>
+</div>
 
         <!-- Next Project Footer Bar -->
         <!-- <div class="border-t border-outline pt-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
