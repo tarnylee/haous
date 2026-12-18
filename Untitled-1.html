@@ -408,26 +408,30 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </a>
           </div>
 
-          <!-- Work 6: 6 cols (4:3) -->
-          <div class="col-span-12 md:col-span-6 md:pt-gutter-xl">
-            <a href="portfolio-details.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md">
-              <div class="overflow-hidden rounded-md bg-surface-container aspect-[3/4]">
-                <img src="assets/img/portfolio/innodisk.jpg" alt="innodisk 宜鼎" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]">
-              </div>
-              <header class="flex items-baseline justify-between gap-gutter-md border-b border-outline pb-gutter-md">
-                <div>
-                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-accent-text transition-colors duration-state-change">
-                    宜鼎國際
-                  </h3>
-                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
-                    展覽視覺規劃
-                  </p>
-                </div>
-                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">2008</span>
-              </header>
-            </a>
-          </div>
-        </div>
+         <!-- Work 6: 6 cols -->
+<div class="col-span-12 md:col-span-6 md:pt-gutter-xl">
+  <a href="portfolio-details.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md">
+
+    <div class="flex justify-center overflow-hidden rounded-md bg-surface-container">
+      <img src="assets/img/portfolio/innodisk.jpg"
+           alt="innodisk 宜鼎"
+           class="w-auto h-auto max-w-full object-contain">
+    </div>
+
+    <header class="flex items-baseline justify-between gap-gutter-md border-b border-outline pb-gutter-md">
+      <div>
+        <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-accent-text transition-colors duration-state-change">
+          宜鼎國際
+        </h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+          展覽視覺規劃
+        </p>
+      </div>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">2008</span>
+    </header>
+  </a>
+</div>
+</div>
       </section>
 
       <!-- Services Section (WHAT WE DO / Our Services.) -->
