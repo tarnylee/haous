@@ -117,10 +117,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     
 <!-- Header -->
-<header class="sticky top-0 z-40 bg-surface border-b border-outline">
+<header class="sticky top-0 z-40 w-full bg-surface border-b border-outline">
 
-  <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
-
+  <!-- Header Container -->
+  <div class="w-full max-w-7xl mx-auto box-border px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
     <!-- LOGO -->
     <a href="#top" class="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
       <img
@@ -176,11 +176,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   </div>
 
-  <!-- Mobile Navigation Drawer -->
-  <div id="mobile-menu" class="hidden md:hidden border-t border-outline bg-surface px-gutter-lg py-gutter-lg">
+ <!-- Mobile Navigation -->
+<div class="md:hidden w-full border-t border-outline">
 
-    <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
-
+  <nav class="w-full max-w-7xl mx-auto box-border px-gutter-lg py-gutter-md flex flex-col">
       <!-- ABOUT Mobile Dropdown -->
 <details class="group">
 
@@ -232,7 +231,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </header>
 
       <!-- Hero Section -->
-      <section class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl md:pt-section-sm pb-section-sm">
+      <section class="w-full max-w-7xl mx-auto box-border px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
         <div class="grid grid-cols-12 gap-gutter-lg">
           <div class="col-span-12 lg:col-span-10 flex flex-col gap-gutter-md">
             <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase tracking-widest">
@@ -292,7 +291,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- Selected Works (6 Works, Irregular Editorial Grid) -->
-      <section id="works" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+      <section id="works" class="w-full max-w-7xl mx-auto box-border px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
           <div class="flex flex-col gap-gutter-xs">
             <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
@@ -435,7 +434,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- Services Section (WHAT WE DO / Our Services.) -->
-      <section id="services" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+      <section id="services" class="w-full max-w-7xl mx-auto box-border px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
         <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
           <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
             WHAT I DO
@@ -542,8 +541,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- About Section -->
-      <section id="about"
-  class="w-full max-w-7xl mx-auto px-6 md:px-8 py-section-sm md:py-section border-t border-outline">
+      <section id="about" class="w-full max-w-7xl mx-auto box-border px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
         <div class="grid grid-cols-12 gap-gutter-xl items-center">
           <div class="col-span-12 lg:col-span-6 flex flex-col gap-gutter-lg">
             <div class="flex flex-col gap-gutter-xs">
@@ -591,7 +589,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- Process Section (5 Stages) -->
-      <section id="process" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+      <section id="process" class="w-full max-w-7xl mx-auto box-border px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
           <div class="flex flex-col gap-gutter-xs">
             <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
@@ -649,7 +647,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
       <!-- Pricing Section -->
-      <section id="pricing" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+      <section id="pricing" class="w-full max-w-7xl mx-auto box-border px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
           <div class="flex flex-col gap-gutter-xs">
             <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
@@ -752,8 +750,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- FAQ Section -->
-      <section id="faq"
-  class="w-full max-w-7xl mx-auto px-6 md:px-8 py-section-sm md:py-section border-t border-outline">
+      <section id="faq" class="w-full max-w-7xl mx-auto box-border px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
         <div class="grid grid-cols-12 gap-gutter-xl">
           <div class="col-span-12 lg:col-span-4 flex flex-col gap-gutter-sm">
             <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
@@ -822,7 +819,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 <!-- Client reviews Carousel (Option 3) -->
-      <section id="client-reviews" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
+      <section id="client-reviews" class="w-full max-w-7xl mx-auto box-border px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
         <div class="flex items-start justify-between gap-gutter-lg mb-gutter-xl">
           <div class="flex flex-col gap-gutter-xs">
             <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
@@ -937,8 +934,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
     <!-- Contact Section -->
-<section id="contact"
-  class="w-full max-w-7xl mx-auto px-6 md:px-8 py-section-sm md:py-section border-t border-outline">
+<section id="contact" class="w-full max-w-7xl mx-auto box-border px-gutter-lg md:px-page-margin py-section-sm md:py-section border-t border-outline">
 
   <div class="grid grid-cols-12 gap-gutter-xl">
 
