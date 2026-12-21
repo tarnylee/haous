@@ -113,7 +113,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <!-- Contextual Header (Detail Page) -->
     <header class="sticky top-0 z-40 bg-surface border-b border-outline">
       <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
-        <a href="index.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase shrink-0">
+        <a href="index.html#works" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase shrink-0">
           <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
           <span><span class="hidden sm:inline">BACK TO </span>WORKS</span>
         </a>
@@ -126,7 +126,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       />
     </a>
 
-        <a href="index.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs bg-surface-elevated text-on-surface px-gutter-md py-gutter-xs rounded border border-outline-strong hover:bg-surface-container transition-colors duration-state-change uppercase shrink-0">
+        <a href="index.html#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs bg-surface-elevated text-on-surface px-gutter-md py-gutter-xs rounded border border-outline-strong hover:bg-surface-container transition-colors duration-state-change uppercase shrink-0">
           <span data-design-text-token="label-sm" class="font-label text-label-sm">專案詢價 ↗</span>
         </a>
       </div>
@@ -141,17 +141,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               CASE STUDY / 06
             </span>
             <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface">
-              宜鼎國際股份有限公司
+              世貿展覽館攤位設計
             </h1>
             <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
-              以木作結構打造攤位展場，結合立體造型、品牌識別與燈光配置，營造鮮明且具科技感的展示空間。
+              以組合及木作結構打造攤位展場，結合立體造型、品牌識別與燈光配置，營造鮮明且具科技感的展示空間。
             </p>
           </div>
 
           <div class="col-span-12 lg:col-span-5 grid grid-cols-2 gap-gutter-lg border-t lg:border-t-0 lg:border-l border-outline pt-gutter-lg lg:pt-0 lg:pl-gutter-xl">
             <div class="flex flex-col gap-gutter-xs">
               <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">CLIENT</span>
-              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Innodisk Corporation</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Innodisk Corporation宜鼎國際<br>CReTE茂盛電腦<br>QSAN廣盛科技<br>INFO SECURITY資安人</span>
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">YEAR</span>
@@ -159,23 +159,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">SCOPE</span>
-              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">國際電腦展</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">國際電腦展/資訊安全科技展</span>
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">AREA</span>
-              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">3X6M・台北(南港展覽館)</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">世貿一、二館<br>南港展覽館<br>3X6M・6X6M</span>
             </div>
           </div>
         </div>
 
-        <!-- Hero Image (3:2) -->
-       <div class="my-gutter-xl overflow-hidden rounded-md bg-surface-container flex justify-center">
-  <img src="assets/img/portfolio/innodisk.jpg"
-       alt="innodisk 宜鼎 完工照"
-       width="425"
-       height="587"
-       class="w-auto h-auto max-w-full object-contain">
-</div>
+         <!-- Hero Image (3:2) -->
+        <div class="my-gutter-xl overflow-hidden rounded-md bg-surface-container aspect-[3/2]">
+          <img src="assets/img/portfolio/Completed.jpg" alt="現場完工照" class="w-full h-full object-cover">
+        </div>
 
         <!-- Narrative Split -->
           <div class="grid grid-cols-12 gap-gutter-xl py-gutter-xl border-b border-outline">
@@ -189,39 +185,99 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               企業期望透過展場空間展現品牌形象與產品技術實力，打造兼具視覺吸引力與展示機能的專業展覽環境，同時提升參觀者對品牌的辨識度與互動體驗。
             </p>
             <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
-             HAOUS 以品牌識別為設計核心，採用木作結構規劃2個攤位空間，透過弧形立體造型、鮮明品牌色彩與層次燈光，塑造具有科技感的視覺焦點。搭配產品展示櫃、飄氣球及開放式體驗區，讓品牌形象、產品展示與現場互動自然融合，讓位置更好找更明顯，呈現兼具設計美感與商業效益的企業展場。
+             HAOUS 以品牌識別為設計核心，採用組合及木作結構規劃攤位空間，利用立體造型、鮮明品牌色彩與層次燈光，塑造具有科技感的視覺焦點。搭配產品展示櫃、飄氣球及開放式體驗區，讓品牌形象、產品展示與現場互動自然融合，讓位置更好找更明顯，呈現兼具設計美感與商業效益的企業展場。
             </p>
           </div>
         </div>
 
-        <!-- Secondary Gallery (4:3) -->
-<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg py-gutter-xl">
+      
 
-  <!-- Image 1 -->
-  <div>
+<!-- Secondary Gallery (4:3) -->
+<div class="grid grid-cols-1 gap-gutter-lg py-gutter-xl">
+
+  <!-- Image 1: Centered -->
+  <div class="mx-auto w-full md:w-1/2">
     <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
-      <img src="assets/img/portfolio/Threeview_4x3.png"
-           alt="innodisk 宜鼎 三視圖"
-           class="w-full h-full object-cover">
+      <img src="assets/img/portfolio/Threeview_4x3_CReTE.png"
+          alt="crete 茂訊 三視圖"
+          class="w-full h-full object-cover">
     </div>
     <p class="text-right text-sm text-gray-500 mt-2">
-      定稿三視圖
+      茂訊(左上)三視圖
     </p>
   </div>
 
-  <!-- Image 2 -->
-  <div>
+  <!-- Image 2 & 3: Side by Side -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+
+    <!-- Image 2 -->
+    <div>
+      <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+        <img src="assets/img/portfolio/Threeview_4x3_Innodisk.png"
+            alt="Innodisk 宜鼎 三視圖"
+            class="w-full h-full object-cover">
+      </div>
+      <p class="text-right text-sm text-gray-500 mt-2">
+        宜鼎(右上)三視圖
+      </p>
+    </div>
+
+    <!-- Image 3 -->
+    <div>
+      <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+        <img src="assets/img/portfolio/proposal_4x3_Innodisk.png"
+            alt="比稿透視圖"
+            class="w-full h-full object-cover">
+      </div>
+      <p class="text-right text-sm text-gray-500 mt-2">
+        宜鼎第一版提案
+      </p>
+    </div>
+
+  </div>
+
+  <!-- Image 4 & 5: Side by Side -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+
+    <!-- Image 4 -->
+    <div>
+      <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+        <img src="assets/img/portfolio/Threeview_4x3_INFOSECURITY.png"
+            alt="INFO SECURITY 資安人 三視圖"
+            class="w-full h-full object-cover">
+      </div>
+      <p class="text-right text-sm text-gray-500 mt-2">
+        資安人(左下)三視圖
+      </p>
+    </div>
+
+    <!-- Image 5 -->
+    <div>
+      <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
+        <img src="assets/img/portfolio/proposal_4x3_INFOSECURITY.png"
+            alt="資安人比稿透視圖"
+            class="w-full h-full object-cover">
+      </div>
+      <p class="text-right text-sm text-gray-500 mt-2">
+        資安人第一版提案
+      </p>
+    </div>
+
+  </div>
+
+  <!-- Image 6: Centered (Same Size as Image 1) -->
+  <div class="mx-auto w-full md:w-1/2">
     <div class="overflow-hidden rounded-md bg-surface-container aspect-[4/3]">
-      <img src="assets/img/portfolio/proposal_4x3.png"
-           alt="比稿透視圖"
-           class="w-full h-full object-cover">
+      <img src="assets/img/portfolio/Threeview_4x3_Qsan.png"
+          alt="Qsan 廣盛 三視圖"
+          class="w-full h-full object-cover">
     </div>
     <p class="text-right text-sm text-gray-500 mt-2">
-      第一版提案三視圖
+      廣盛(右下)三視圖
     </p>
   </div>
+
 </div>
-
         <!-- Next Project Footer Bar -->
         <!-- <div class="border-t border-outline pt-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
           <div class="flex flex-col gap-gutter-xs">
@@ -260,7 +316,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="flex flex-wrap items-center gap-gutter-xl">
           <a href="index.html" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">HOME</a>
           <!--<a href="../portfolio/Portfolio.html" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">WORKS</a>-->
-          <a href="index.html" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">SERVICES</a>
+          <a href="index.html#services" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">SERVICES</a>
           <!--<a href="../home/Home.html#contact" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">CONTACT</a>-->
         </div>
       </div>
