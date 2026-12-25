@@ -1,0 +1,522 @@
+<!DOCTYPE html><html lang="zh-Hant" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAOUS DESIGN STUDIO｜紅富海動產法拍視覺企劃與影音整合</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fd40b1f539f36170===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#171717',
+        'on-primary': '#F4F1EB',
+        'secondary': '#D9D5CE',
+        'on-secondary': '#171717',
+        'accent': '#A68B70',
+        'on-accent': '#171717',
+        'accent-text': '#715A42',
+        'surface': '#F4F1EB',
+        'surface-elevated': '#FEFCF8',
+        'surface-container': '#E6E2DB',
+        'on-surface': '#171717',
+        'on-surface-variant': '#5F5E5E',
+        'outline': '#D9D5CE',
+        'outline-strong': '#171717',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '58px', letterSpacing: '-0.8px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="assets/img/hao.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Contextual Header (Detail Page) -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="index.html#works" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span><span class="hidden sm:inline">BACK TO </span>WORKS</span>
+        </a>
+
+        <a href="index.html" class="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
+          <img
+            src="assets/img/clients/haous-logo.png"
+            alt="HAOUS LOGO"
+            class="h-12 w-auto object-contain"
+          />
+        </a>
+
+        <a href="index.html#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs bg-surface-elevated text-on-surface px-gutter-md py-gutter-xs rounded border border-outline-strong hover:bg-surface-container transition-colors duration-state-change uppercase shrink-0">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">專案詢價 ↗</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <article class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl md:pt-section-sm pb-section flex flex-col gap-gutter-xl">
+
+        <!-- Project Title & Metadata -->
+        <div class="grid grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-outline">
+          <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase">
+                EVENT VISUAL &amp; VIDEO ARCHIVE · DELIVERED
+              </span>
+              <a href="#video-archive" class="font-label text-label-sm text-on-surface-variant underline hover:text-on-surface">
+                跳至獨立影音分區 ↓
+              </a>
+            </div>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface">
+              紅富海動產法拍系列活動視覺企劃與影音整合
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+              橫跨 2022–2023 年 5 場拍賣／鑑賞會，依黃金、金條、名錶與雞血石／青田石雕刻品切換主視覺語彙，兼顧公部門公信力、現場辨識度與影音成果展示。
+            </p>
+          </div>
+
+          <div class="col-span-12 lg:col-span-5 grid grid-cols-2 gap-gutter-lg border-t lg:border-t-0 lg:border-l border-outline pt-gutter-lg lg:pt-0 lg:pl-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">CLIENT</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">法務部行政執行署新竹分署（協同苗栗地檢）</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">YEAR</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">2022–2023</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">SCOPE</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">系列海報・物件修圖・結案影音</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">SCALE</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">5 場拍賣＆鑑賞會</span>
+            </div>
+            <div class="col-span-2 flex flex-col gap-gutter-xs pt-gutter-sm border-t border-outline">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">ROLE / TOOLS</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">設計美編（Photoshop / Illustrator / Premiere）</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Image (3:2) -->
+        <div class="overflow-hidden rounded-md bg-surface-container aspect-[3/2]">
+          <img src="assets/img/portfolio/Foreclosure.png" alt="紅富海動產法拍系列活動主視覺與拍賣會現場實景" class="w-full h-full object-cover">
+        </div>
+
+        <!-- Background & Core Challenges -->
+        <section class="grid grid-cols-12 gap-gutter-xl py-gutter-xl border-b border-outline">
+          <div class="col-span-12 md:col-span-4">
+            <h2 data-design-text-token="headline-md" class="font-body text-headline-md text-on-surface">
+              背景與核心挑戰
+            </h2>
+          </div>
+          <div class="col-span-12 md:col-span-8 flex flex-col gap-gutter-md">
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+              單一法拍專案涵蓋 5 場大型拍賣／鑑賞會，物件橫跨黃金擺件、金條、ROLEX／Patek Philippe／Audemars Piguet 等名錶，以及雞血石、青田石雕刻品。各場次需在公部門資訊清楚、機關識別並列的框架下，快速建立買家對物件的預期。
+            </p>
+            <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-variant list-disc pl-5">
+              <li><strong class="text-on-surface font-medium">物件跨度大、單一模板易失焦：</strong>黃金、名錶與雕刻藝品的反光與文化語境差異極大，需依場次主題切換色彩與版面節奏。</li>
+              <li><strong class="text-on-surface font-medium">多尺寸與現場可讀性：</strong>需同時兼顧海報、展牆與數位宣傳的資訊層級，確保日期、地點與 QR Code 清晰。</li>
+              <li><strong class="text-on-surface font-medium">多媒材資訊轉譯：</strong>除靜態宣傳外，亦須將複雜的拍賣歷程與公務執行成果，剪輯為易懂、具公信力的影音紀錄。</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Strategy & Design Decisions -->
+        <section class="grid grid-cols-12 gap-gutter-xl py-gutter-xl border-b border-outline">
+          <div class="col-span-12 md:col-span-4">
+            <h2 data-design-text-token="headline-md" class="font-body text-headline-md text-on-surface">
+              策略與設計決策
+            </h2>
+          </div>
+          <div class="col-span-12 md:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+            <div class="bg-surface-elevated p-gutter-lg rounded border border-outline flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-accent-text uppercase">01 / THEME SHIFT</span>
+              <h3 class="font-title text-title-md text-on-surface">依物件切換視覺語彙</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                不強求 5 場套用同視覺，而是以黃金喜慶紅、名錶深紅金、書法宣紙石展與深藍雲紋區隔受眾，換取每場第一眼的物件辨識度。
+              </p>
+            </div>
+            <div class="bg-surface-elevated p-gutter-lg rounded border border-outline flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-accent-text uppercase">02 / HIERARCHY</span>
+              <h3 class="font-title text-title-md text-on-surface">主標諧音＋資訊錨點</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                以「Gold! 買吧」「石尚遇見你」「金生有你」「琉金歲月 石來運轉」拉高記憶點。
+              </p>
+            </div>
+            <div class="bg-surface-elevated p-gutter-lg rounded border border-outline flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-accent-text uppercase">03 / VIDEO ARCHIVE</span>
+              <h3 class="font-title text-title-md text-on-surface">分類影音呈現能力</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                依「紅富海專案結案」、「機關業務介紹」與「質性公務紀錄」三類嵌入展示，清楚呈現剪輯節奏與不同調性的敘事整合力。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5-Event Poster Matrix -->
+        <section class="py-gutter-xl border-b border-outline flex flex-col gap-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div>
+              <span class="font-label text-label-sm text-accent-text uppercase">5-EVENT POSTER SERIES</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+                五場拍賣會與鑑賞會宣傳海報矩陣
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant">
+              依場次時間序排列（2022 年 1 月–2023 年 3 月），呈現不同尺寸與物件調性
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+            <figure class="bg-surface-elevated border border-outline rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="overflow-hidden rounded bg-surface-container aspect-[3/4]">
+                <img src="assets/img/portfolio/auction01.png" alt="第一次拍賣宣傳海報 Gold 買吧" class="w-full h-full object-cover">
+              </div>
+              <figcaption class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-accent-text uppercase">01 / 111.01.19 · 黃金專場</span>
+                <p class="font-body text-body-md text-on-surface-variant">「Gold! 買吧」：以傳統紋樣與吉祥物建立親和力，集中呈現黃金擺件與元寶量感。</p>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-surface-elevated border border-outline rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="overflow-hidden rounded bg-surface-container aspect-[3/4]">
+                <img src="assets/img/portfolio/auction02.png" alt="聯合拍賣會宣傳海報 金條與名錶" class="w-full h-full object-cover">
+              </div>
+              <figcaption class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-accent-text uppercase">02 / 111.04.12 · 聯合拍賣</span>
+                <p class="font-body text-body-md text-on-surface-variant">「買落去 聯合拍賣會」：高對比藍白主標強化行動號召，底部以金條與錶款排列建立資產焦點。</p>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-surface-elevated border border-outline rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="overflow-hidden rounded bg-surface-container aspect-[16/9] md:aspect-[3/4]">
+                <img src="assets/img/portfolio/auction03.png" alt="第三次拍賣宣傳 石尚遇見你 雞血石青田石珍品展" class="w-full h-full object-cover">
+              </div>
+              <figcaption class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-accent-text uppercase">03 / 180×88cm · 雕刻珍品展</span>
+                <p class="font-body text-body-md text-on-surface-variant">「石尚遇見你」：橫式展牆以書法底紋與印章徽章定調，凸顯雞血石與青田石雕件色彩。</p>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-surface-elevated border border-outline rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="overflow-hidden rounded bg-surface-container aspect-[3/4]">
+                <img src="assets/img/portfolio/auction04.png" alt="第四次拍賣宣傳 金生有你 名錶與對戒" class="w-full h-full object-cover">
+              </div>
+              <figcaption class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-accent-text uppercase">04 / 111.12.23鑑賞·112.01.03拍賣</span>
+                <p class="font-body text-body-md text-on-surface-variant">「金生有你 13914」：跨年檔期聚焦 ROLEX、Patek Philippe、AP 與對戒，搭配展台去背凸顯錶殼層次。</p>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-surface-elevated border border-outline rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="overflow-hidden rounded bg-surface-container aspect-[3/4]">
+                <img src="assets/img/portfolio/auction05.png" alt="第五次拍賣宣傳 琉金歲月 石來運轉" class="w-full h-full object-cover">
+              </div>
+              <figcaption class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-accent-text uppercase">05 / 112.02.21鑑賞·03.07拍賣</span>
+                <p class="font-body text-body-md text-on-surface-variant">「琉金歲月 石來運轉」：以深藍雲紋與雙欄日期模組整合琉璃、名錶與奇石藝品跨品項拍賣。</p>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-surface-elevated border border-outline rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="overflow-hidden rounded bg-surface-container aspect-[3/4]">
+                <!-- 請將此處 src 換成你的拍賣會現場實景圖檔路徑 -->
+                <img src="assets/img/portfolio/auction06-onsite.png" alt="紅富海動產法拍現場實景落地照" class="w-full h-full object-cover">
+              </div>
+              <figcaption class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-accent-text uppercase">06 / 現場實景</span>
+                <p class="font-body text-body-md text-on-surface-variant">拍賣會與鑑賞會現場實拍，驗證平面完稿在真實場域中的視覺可讀性。</p>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- =========================================
+             DEDICATED VIDEO ARCHIVE SECTION (嵌入式影音雙軌分區)
+        ========================================== -->
+        <section id="video-archive" class="py-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-outline pb-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-accent-text uppercase">INDEPENDENT VIDEO ARCHIVE</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+                影音
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant">
+                結案報告、機關業務介紹與質性公務紀錄
+              </p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="flex flex-wrap gap-gutter-sm" role="tablist" aria-label="影音成果篩選">
+              <button type="button" data-video-filter="all" class="video-filter-btn bg-primary text-on-primary px-gutter-md py-gutter-xs rounded border border-outline-strong font-label text-label-sm uppercase">
+                全部顯示
+              </button>
+              <button type="button" data-video-filter="project" class="video-filter-btn bg-surface-elevated text-on-surface px-gutter-md py-gutter-xs rounded border border-outline-strong font-label text-label-sm uppercase hover:bg-surface-container">
+                紅富海影片
+              </button>
+              <button type="button" data-video-filter="intro" class="video-filter-btn bg-surface-elevated text-on-surface px-gutter-md py-gutter-xs rounded border border-outline-strong font-label text-label-sm uppercase hover:bg-surface-container">
+                介紹類影片
+              </button>
+              <button type="button" data-video-filter="public" class="video-filter-btn bg-surface-elevated text-on-surface px-gutter-md py-gutter-xs rounded border border-outline-strong font-label text-label-sm uppercase hover:bg-surface-container">
+                質性公務類影片
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl">
+
+            <!-- Video 1: 紅富海影片 -->
+            <div data-video-track="project" class="bg-surface-elevated border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-accent-text uppercase">紅富海影片・結案報告</span>
+                <span class="font-label text-label-sm text-on-surface-variant">15:00</span>
+              </div>
+              <div class="overflow-hidden rounded bg-surface-container aspect-video">
+                <iframe
+                  class="w-full h-full"
+                  src="https://www.youtube.com/embed/F3hSAS7X2Q8"
+                  title="行政執行的創新時代｜紅富海系列拍賣會與鑑賞會結案報告影音"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen>
+                </iframe>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-on-surface">行政執行的創新時代</h3>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  串聯系列拍賣與鑑賞會實景、物件焦點與行銷節奏，作為結案彙報與跨案提案範本。
+                </p>
+              </div>
+            </div>
+
+            <!-- Video 2: 介紹類影片 -->
+            <div data-video-track="intro" class="bg-surface-elevated border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-accent-text uppercase">介紹類影片</span>
+                <span class="font-label text-label-sm text-on-surface-variant">YouTube 嵌入</span>
+              </div>
+              <div class="overflow-hidden rounded bg-surface-container aspect-video">
+                <iframe
+                  class="w-full h-full"
+                  src="https://www.youtube.com/embed/CTcibRh1YYk"
+                  title="介紹類影片"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen>
+                </iframe>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-on-surface">行政執行署業務介紹影片</h3>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  展示公部門資訊轉譯能力，以清楚圖卡與旁白節奏降低民眾對業務與流程的理解門檻。
+                </p>
+              </div>
+            </div>
+
+            <!-- Video 3: 質性公務類影片 1 -->
+            <div data-video-track="public" class="bg-surface-elevated border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-accent-text uppercase">質性公務類影片・01</span>
+                <span class="font-label text-label-sm text-on-surface-variant">YouTube 嵌入</span>
+              </div>
+              <div class="overflow-hidden rounded bg-surface-container aspect-video">
+                <iframe
+                  class="w-full h-full"
+                  src="https://www.youtube.com/embed/2Y5nZ3sFcpQ"
+                  title="質性公務類影片 01"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen>
+                </iframe>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-on-surface">公務執行紀實影音（一）</h3>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  呈現案件執行脈絡與跨單位協作紀錄，以穩重剪輯節奏建立公信力。
+                </p>
+              </div>
+            </div>
+
+            <!-- Video 4: 質性公務類影片 2 -->
+            <div data-video-track="public" class="bg-surface-elevated border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-accent-text uppercase">質性公務類影片・02</span>
+                <span class="font-label text-label-sm text-on-surface-variant">YouTube 嵌入</span>
+              </div>
+              <div class="overflow-hidden rounded bg-surface-container aspect-video">
+                <iframe
+                  class="w-full h-full"
+                  src="https://www.youtube.com/embed/8aTHINI0Q5E"
+                  title="質性公務類影片 02"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen>
+                </iframe>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-on-surface">公務執行紀實影音（二）</h3>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  作為跨案影音剪輯與敘事統籌之參考成果，完整展現不同題材的節奏掌控。
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Outcomes & Inquiry CTA -->
+        <section class="border-t border-outline pt-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-12 lg:col-span-8 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-accent-text uppercase">OUTCOMES &amp; INQUIRY</span>
+            <h2 class="font-headline text-headline-md text-on-surface">
+              單一美編串聯平面、修圖與影音的落地實戰
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant">
+              對設計公司與主管而言，具備從活動視覺延伸到 Premiere 影音輸出的完整統籌力；對潛在業主而言，可依「多場次活動視覺」、「高單價物件修圖」或「結案報告影音」彈性詢價。[待補充數據/細節：實際拍賣場次明細、成交或參與熱度]
+            </p>
+          </div>
+          <div class="col-span-12 lg:col-span-4 flex lg:justify-end">
+            <a href="index.html#contact" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-gutter-md rounded border border-outline-strong hover:bg-on-surface-variant transition-colors duration-state-change uppercase tracking-wider">
+              <span class="font-label text-label-lg">洽詢類似專案 ↗</span>
+            </a>
+          </div>
+        </section>
+
+      </article>
+    </main>
+
+    <!-- Footer (Shared Shell) -->
+    <footer class="border-t border-outline bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-on-surface">HAOUS.</span>
+          <a href="https://line.me/R/ti/p/@wuw0691b" target="_blank" rel="noopener noreferrer">
+            <img src="https://qr-official.line.me/gs/M_wuw0691b_GW.png"
+                 width="80"
+                 alt="加入 HAOUS LINE 官方帳號">
+          </a>
+          <p class="font-body text-body-md text-on-surface">
+            <strong>Email:</strong>
+            <a href="mailto:tarnylee@icloud.com"
+               class="hover:text-accent-text transition-colors">
+               tarnylee@icloud.com
+            </a>
+          </p>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            © 2026 HAOUS. Independent Design Studio. All rights reserved.
+          </span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-xl">
+          <a href="index.html" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">HOME</a>
+          <a href="index.html#services" class="font-label text-label-lg text-on-surface hover:text-accent-text transition-colors duration-state-change uppercase">SERVICES</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.video-filter-btn');
+      const tracks = document.querySelectorAll('[data-video-track]');
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-video-filter');
+          buttons.forEach((b) => {
+            b.classList.remove('bg-primary', 'text-on-primary');
+            b.classList.add('bg-surface-elevated', 'text-on-surface');
+          });
+          btn.classList.remove('bg-surface-elevated', 'text-on-surface');
+          btn.classList.add('bg-primary', 'text-on-primary');
+
+          tracks.forEach((track) => {
+            const type = track.getAttribute('data-video-track');
+            track.classList.toggle('hidden', filter !== 'all' && filter !== type);
+          });
+        });
+      });
+    })();
+  </script>
+</body></html>
