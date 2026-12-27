@@ -358,6 +358,47 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </div>
     </footer>
-
+<!-- Back to Top Button -->
+    <a
+      href="#top"
+      id="back-to-top"
+      aria-label="回到頂端"
+      title="回到頂端"
+      class="hidden fixed bottom-6 right-6 z-50
+            w-12 h-12 rounded-full
+            bg-primary text-on-primary
+            border border-outline-strong
+            shadow-md
+            flex items-center justify-center
+            transition-all duration-300
+            hover:bg-accent hover:text-on-accent
+            focus-visible:outline-none
+            focus-visible:ring-2 focus-visible:ring-accent"
+    >
+      <span class="material-symbols-outlined text-2xl" aria-hidden="true">
+        keyboard_arrow_up
+      </span>
+    </a>
   </div>
+   <script>
+    // Back to Top Button
+    (function () {
+      var backToTop = document.getElementById('back-to-top');
+
+      if (backToTop) {
+
+        // 捲動超過 300px 才顯示按鈕
+        window.addEventListener('scroll', function () {
+
+          if (window.scrollY > 300) {
+            backToTop.classList.remove('hidden');
+          } else {
+            backToTop.classList.add('hidden');
+          }
+
+        }, { passive: true });
+
+      }
+    })();
+  </script>
 </body></html>
